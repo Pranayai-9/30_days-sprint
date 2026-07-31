@@ -1,0 +1,23 @@
+from machine import Pin
+from time import sleep_ms
+rLED = Pin(16, Pin.OUT)
+gLED = Pin(15, Pin.OUT)
+bLED = Pin(14, Pin.OUT)
+while True:
+rLED.on()
+sleep_ms(300)
+gLED.on()
+sleep_ms(300)
+bLED.on()
+sleep_ms(300)
+rLED.off()
+sleep_ms(300)
+gLED.off()
+sleep_ms(300)
+bLED.off()
+sleep_ms(300)
+rLED.toggle()
+sleep_ms(300)
+gLED.toggle()
+sleep_ms(300)
+bLED.toggle()
